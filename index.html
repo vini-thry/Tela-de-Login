@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css" type="text/css">
+    <script src="main.js"></script>
+    <title>Login</title>
+</head>
+<body>
+    <div id="background" class="background">
+        <div id="main" class="main">
+            <h1 class="login_text">Login</h1>
+         <input type="email" id="email" class="email" onchange="validateFild()" placeholder=" Digite o Email">
+
+         <input type="password" id="password" class="password" onchange="validateFild()" placeholder="Digite a Senha" required>
+
+            <div class="buttonsLogin">
+             <button id="button_enter" class="button_enter"  disabled="true">Entrar</button>
+             <button id="button_create" class="button_create">Criar Conta</button>
+            </div>
+         <button class="password_forget" id="password_forget" disabled="true">Esqueci minha Senha</u> 
+
+        </div>
+         
+    </div>
+
+</body>
+</html>
